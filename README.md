@@ -8,11 +8,11 @@ I'm also a huge fan of open-source, and I try to contribute back to the communit
 
 #### 👷 Check out what I'm currently working on
 
+- [ivuorinen/dotfiles](https://github.com/ivuorinen/dotfiles) - These are my dotfiles. There are many like &#39;em, but these are mine. (1 day ago)
 - [ivuorinen/cheatsheet-tldr](https://github.com/ivuorinen/cheatsheet-tldr) - tldr-pages/tldr pages for cheat/cheat (1 day ago)
 - [ivuorinen/starred](https://github.com/ivuorinen/starred) - Automatically updated list of my starred repos. (1 day ago)
 - [ivuorinen/actions](https://github.com/ivuorinen/actions) - a collection of reusable GitHub Actions designed to streamline CI/CD processes and ensure code quality (1 day ago)
-- [ivuorinen/nitpicker-tui](https://github.com/ivuorinen/nitpicker-tui) - A terminal browser for a nitpicker findings store (ivuorinen/skills/nitpicker) (1 day ago)
-- [ivuorinen/dotfiles](https://github.com/ivuorinen/dotfiles) - These are my dotfiles. There are many like &#39;em, but these are mine. (2 days ago)
+- [ivuorinen/nitpicker-tui](https://github.com/ivuorinen/nitpicker-tui) - A terminal browser for a nitpicker findings store (ivuorinen/skills/nitpicker) (2 days ago)
 
 #### 👨‍💻 Repositories I created recently
 
@@ -24,19 +24,19 @@ I'm also a huge fan of open-source, and I try to contribute back to the communit
 
 #### 🚀 Latest releases I've contributed to
 
-- [ivuorinen/actions](https://github.com/ivuorinen/actions) ([v2026.12.08](https://github.com/ivuorinen/actions/releases/tag/v2026.12.08), 1 day ago) - a collection of reusable GitHub Actions designed to streamline CI/CD processes and ensure code quality
-- [ivuorinen/nitpicker-tui](https://github.com/ivuorinen/nitpicker-tui) ([v1.0.0](https://github.com/ivuorinen/nitpicker-tui/releases/tag/v1.0.0), 1 day ago) - A terminal browser for a nitpicker findings store (ivuorinen/skills/nitpicker)
-- [ville6000/tfs](https://github.com/ville6000/tfs) ([v0.19.0](https://github.com/ville6000/tfs/releases/tag/v0.19.0), 1 day ago) - Terminal client for on-prem Azure DevOps Server (TFS): browse work items, the backlog tree and pull requests in an interactive TUI, and spin up git worktrees from work items.
-- [ivuorinen/dotfiles](https://github.com/ivuorinen/dotfiles) ([26.12.7](https://github.com/ivuorinen/dotfiles/releases/tag/26.12.7), 2 days ago) - These are my dotfiles. There are many like &#39;em, but these are mine.
-- [ivuorinen/davdrive](https://github.com/ivuorinen/davdrive) ([v1.1.0](https://github.com/ivuorinen/davdrive/releases/tag/v1.1.0), 3 days ago) - `davdrive` serves the share as NFSv4 on 127.0.0.1 and mounts that with the operating system&#39;s own NFS client.
+- [ivuorinen/actions](https://github.com/ivuorinen/actions) ([v2026.12.09](https://github.com/ivuorinen/actions/releases/tag/v2026.12.09), 1 day ago) - a collection of reusable GitHub Actions designed to streamline CI/CD processes and ensure code quality
+- [ivuorinen/dotfiles](https://github.com/ivuorinen/dotfiles) ([26.12.9](https://github.com/ivuorinen/dotfiles/releases/tag/26.12.9), 1 day ago) - These are my dotfiles. There are many like &#39;em, but these are mine.
+- [ivuorinen/nitpicker-tui](https://github.com/ivuorinen/nitpicker-tui) ([v1.0.0](https://github.com/ivuorinen/nitpicker-tui/releases/tag/v1.0.0), 2 days ago) - A terminal browser for a nitpicker findings store (ivuorinen/skills/nitpicker)
+- [ville6000/tfs](https://github.com/ville6000/tfs) ([v0.19.0](https://github.com/ville6000/tfs/releases/tag/v0.19.0), 2 days ago) - Terminal client for on-prem Azure DevOps Server (TFS): browse work items, the backlog tree and pull requests in an interactive TUI, and spin up git worktrees from work items.
+- [ivuorinen/davdrive](https://github.com/ivuorinen/davdrive) ([v1.1.0](https://github.com/ivuorinen/davdrive/releases/tag/v1.1.0), 4 days ago) - `davdrive` serves the share as NFSv4 on 127.0.0.1 and mounts that with the operating system&#39;s own NFS client.
 
 #### ⭐ Recent Stars
 
-- [gopasspw/gopass](https://github.com/gopasspw/gopass) - The slightly more awesome standard unix password manager for teams (2 days ago)
-- [folke/ha-auto-grid](https://github.com/folke/ha-auto-grid) - Automatically populated Home Assistant card grids with backend filtering and shared card configuration. (2 days ago)
-- [Kareadita/Kavita](https://github.com/Kareadita/Kavita) - Kavita is a fast, feature rich, cross platform reading server. Built with the goal of being a full solution for all your reading needs. Setup your own server and share your reading collection with your friends and family. (3 days ago)
-- [github/gh-stack](https://github.com/github/gh-stack) - GitHub Stacked PRs (4 days ago)
-- [smnatale/nvim_native](https://github.com/smnatale/nvim_native) - A minimal Neovim config with zero plugins - built on native 0.11&#43; features (6 days ago)
+- [gopasspw/gopass](https://github.com/gopasspw/gopass) - The slightly more awesome standard unix password manager for teams (3 days ago)
+- [folke/ha-auto-grid](https://github.com/folke/ha-auto-grid) - Automatically populated Home Assistant card grids with backend filtering and shared card configuration. (3 days ago)
+- [Kareadita/Kavita](https://github.com/Kareadita/Kavita) - Kavita is a fast, feature rich, cross platform reading server. Built with the goal of being a full solution for all your reading needs. Setup your own server and share your reading collection with your friends and family. (4 days ago)
+- [github/gh-stack](https://github.com/github/gh-stack) - GitHub Stacked PRs (5 days ago)
+- [smnatale/nvim_native](https://github.com/smnatale/nvim_native) - A minimal Neovim config with zero plugins - built on native 0.11&#43; features (1 week ago)
 
 
 
