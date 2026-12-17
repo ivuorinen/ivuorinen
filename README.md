@@ -8,11 +8,11 @@ I'm also a huge fan of open-source, and I try to contribute back to the communit
 
 #### 👷 Check out what I'm currently working on
 
-- [ivuorinen/cheatsheet-tldr](https://github.com/ivuorinen/cheatsheet-tldr) - tldr-pages/tldr pages for cheat/cheat (1 day ago)
+- [ivuorinen/ghaw-auditor](https://github.com/ivuorinen/ghaw-auditor) - GitHub Actions &amp; Workflows Auditor - analyze and audit GitHub Actions ecosystem (1 day ago)
 - [ivuorinen/starred](https://github.com/ivuorinen/starred) - Automatically updated list of my starred repos. (1 day ago)
-- [ivuorinen/actions](https://github.com/ivuorinen/actions) - a collection of reusable GitHub Actions designed to streamline CI/CD processes and ensure code quality (1 day ago)
-- [ivuorinen/gibidify](https://github.com/ivuorinen/gibidify) - gibidify is a CLI application written in Go that scans a source directory recursively and aggregates code files into a single text file for LLMs. (2 days ago)
-- [ivuorinen/hiha-arvio](https://github.com/ivuorinen/hiha-arvio) - A playful Finnish take on agile estimation through shake gestures. (6 days ago)
+- [ivuorinen/stylelint-a11y](https://github.com/ivuorinen/stylelint-a11y) - Plugin for stylelint with a11y rules (1 day ago)
+- [ivuorinen/cheatsheet-tldr](https://github.com/ivuorinen/cheatsheet-tldr) - tldr-pages/tldr pages for cheat/cheat (2 days ago)
+- [ivuorinen/actions](https://github.com/ivuorinen/actions) - a collection of reusable GitHub Actions designed to streamline CI/CD processes and ensure code quality (2 days ago)
 
 #### 👨‍💻 Repositories I created recently
 
@@ -24,15 +24,15 @@ I'm also a huge fan of open-source, and I try to contribute back to the communit
 
 #### 🚀 Latest releases I've contributed to
 
-- [ivuorinen/actions](https://github.com/ivuorinen/actions) ([v2026.12.15](https://github.com/ivuorinen/actions/releases/tag/v2026.12.15), 1 day ago) - a collection of reusable GitHub Actions designed to streamline CI/CD processes and ensure code quality
-- [ivuorinen/dotfiles](https://github.com/ivuorinen/dotfiles) ([26.12.15](https://github.com/ivuorinen/dotfiles/releases/tag/26.12.15), 1 day ago) - These are my dotfiles. There are many like &#39;em, but these are mine.
-- [ville6000/tfs](https://github.com/ville6000/tfs) ([v0.21.1](https://github.com/ville6000/tfs/releases/tag/v0.21.1), 1 day ago) - Terminal client for on-prem Azure DevOps Server (TFS): browse work items, the backlog tree and pull requests in an interactive TUI, and spin up git worktrees from work items.
-- [ivuorinen/obsidian-gh-projects](https://github.com/ivuorinen/obsidian-gh-projects) ([2026.12.4](https://github.com/ivuorinen/obsidian-gh-projects/releases/tag/2026.12.4), 2 days ago) - [WIP] Obsidian.md plugin for GitHub projects listing. Optimized for Base listing.
+- [ivuorinen/actions](https://github.com/ivuorinen/actions) ([v2026.12.16](https://github.com/ivuorinen/actions/releases/tag/v2026.12.16), 1 day ago) - a collection of reusable GitHub Actions designed to streamline CI/CD processes and ensure code quality
+- [ivuorinen/dotfiles](https://github.com/ivuorinen/dotfiles) ([26.12.16](https://github.com/ivuorinen/dotfiles/releases/tag/26.12.16), 1 day ago) - These are my dotfiles. There are many like &#39;em, but these are mine.
+- [ville6000/tfs](https://github.com/ville6000/tfs) ([v0.21.1](https://github.com/ville6000/tfs/releases/tag/v0.21.1), 2 days ago) - Terminal client for on-prem Azure DevOps Server (TFS): browse work items, the backlog tree and pull requests in an interactive TUI, and spin up git worktrees from work items.
+- [ivuorinen/obsidian-gh-projects](https://github.com/ivuorinen/obsidian-gh-projects) ([2026.12.4](https://github.com/ivuorinen/obsidian-gh-projects/releases/tag/2026.12.4), 3 days ago) - [WIP] Obsidian.md plugin for GitHub projects listing. Optimized for Base listing.
 - [ivuorinen/nitpicker-tui](https://github.com/ivuorinen/nitpicker-tui) ([v1.0.0](https://github.com/ivuorinen/nitpicker-tui/releases/tag/v1.0.0), 1 week ago) - A terminal browser for a nitpicker findings store (ivuorinen/skills/nitpicker)
 
 #### ⭐ Recent Stars
 
-- [ivuorinen/f2b](https://github.com/ivuorinen/f2b) - A modern, secure, and extensible Go CLI tool for managing Fail2Ban jails and bans (5 days ago)
+- [ivuorinen/f2b](https://github.com/ivuorinen/f2b) - A modern, secure, and extensible Go CLI tool for managing Fail2Ban jails and bans (6 days ago)
 - [gopasspw/gopass](https://github.com/gopasspw/gopass) - The slightly more awesome standard unix password manager for teams (1 week ago)
 - [folke/ha-auto-grid](https://github.com/folke/ha-auto-grid) - Automatically populated Home Assistant card grids with backend filtering and shared card configuration. (1 week ago)
 - [Kareadita/Kavita](https://github.com/Kareadita/Kavita) - Kavita is a fast, feature rich, cross platform reading server. Built with the goal of being a full solution for all your reading needs. Setup your own server and share your reading collection with your friends and family. (1 week ago)
