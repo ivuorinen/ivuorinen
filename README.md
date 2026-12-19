@@ -8,11 +8,11 @@ I'm also a huge fan of open-source, and I try to contribute back to the communit
 
 #### 👷 Check out what I'm currently working on
 
-- [ivuorinen/gibidify](https://github.com/ivuorinen/gibidify) - gibidify is a CLI application written in Go that scans a source directory recursively and aggregates code files into a single text file for LLMs. (1 day ago)
 - [ivuorinen/cheatsheet-tldr](https://github.com/ivuorinen/cheatsheet-tldr) - tldr-pages/tldr pages for cheat/cheat (1 day ago)
 - [ivuorinen/starred](https://github.com/ivuorinen/starred) - Automatically updated list of my starred repos. (1 day ago)
-- [ivuorinen/ghaw-auditor](https://github.com/ivuorinen/ghaw-auditor) - GitHub Actions &amp; Workflows Auditor - analyze and audit GitHub Actions ecosystem (2 days ago)
-- [ivuorinen/stylelint-a11y](https://github.com/ivuorinen/stylelint-a11y) - Plugin for stylelint with a11y rules (2 days ago)
+- [ivuorinen/gibidify](https://github.com/ivuorinen/gibidify) - gibidify is a CLI application written in Go that scans a source directory recursively and aggregates code files into a single text file for LLMs. (2 days ago)
+- [ivuorinen/stylelint-a11y](https://github.com/ivuorinen/stylelint-a11y) - Plugin for stylelint with a11y rules (3 days ago)
+- [ivuorinen/ghaw-auditor](https://github.com/ivuorinen/ghaw-auditor) - GitHub Actions &amp; Workflows Auditor - analyze and audit GitHub Actions ecosystem (3 days ago)
 
 #### 👨‍💻 Repositories I created recently
 
@@ -24,10 +24,10 @@ I'm also a huge fan of open-source, and I try to contribute back to the communit
 
 #### 🚀 Latest releases I've contributed to
 
-- [ivuorinen/dotfiles](https://github.com/ivuorinen/dotfiles) ([26.12.17](https://github.com/ivuorinen/dotfiles/releases/tag/26.12.17), 1 day ago) - These are my dotfiles. There are many like &#39;em, but these are mine.
-- [ville6000/tfs](https://github.com/ville6000/tfs) ([v0.22.0](https://github.com/ville6000/tfs/releases/tag/v0.22.0), 1 day ago) - Terminal client for on-prem Azure DevOps Server (TFS): browse work items, the backlog tree and pull requests in an interactive TUI, and spin up git worktrees from work items.
-- [ivuorinen/actions](https://github.com/ivuorinen/actions) ([v2026.12.16](https://github.com/ivuorinen/actions/releases/tag/v2026.12.16), 2 days ago) - a collection of reusable GitHub Actions designed to streamline CI/CD processes and ensure code quality
-- [ivuorinen/obsidian-gh-projects](https://github.com/ivuorinen/obsidian-gh-projects) ([2026.12.4](https://github.com/ivuorinen/obsidian-gh-projects/releases/tag/2026.12.4), 4 days ago) - [WIP] Obsidian.md plugin for GitHub projects listing. Optimized for Base listing.
+- [ivuorinen/dotfiles](https://github.com/ivuorinen/dotfiles) ([26.12.18](https://github.com/ivuorinen/dotfiles/releases/tag/26.12.18), 1 day ago) - These are my dotfiles. There are many like &#39;em, but these are mine.
+- [ville6000/tfs](https://github.com/ville6000/tfs) ([v0.23.0](https://github.com/ville6000/tfs/releases/tag/v0.23.0), 1 day ago) - Terminal client for on-prem Azure DevOps Server (TFS): browse work items, the backlog tree and pull requests in an interactive TUI, and spin up git worktrees from work items.
+- [ivuorinen/actions](https://github.com/ivuorinen/actions) ([v2026.12.16](https://github.com/ivuorinen/actions/releases/tag/v2026.12.16), 3 days ago) - a collection of reusable GitHub Actions designed to streamline CI/CD processes and ensure code quality
+- [ivuorinen/obsidian-gh-projects](https://github.com/ivuorinen/obsidian-gh-projects) ([2026.12.4](https://github.com/ivuorinen/obsidian-gh-projects/releases/tag/2026.12.4), 5 days ago) - [WIP] Obsidian.md plugin for GitHub projects listing. Optimized for Base listing.
 - [ivuorinen/nitpicker-tui](https://github.com/ivuorinen/nitpicker-tui) ([v1.0.0](https://github.com/ivuorinen/nitpicker-tui/releases/tag/v1.0.0), 1 week ago) - A terminal browser for a nitpicker findings store (ivuorinen/skills/nitpicker)
 
 #### ⭐ Recent Stars
@@ -36,7 +36,7 @@ I'm also a huge fan of open-source, and I try to contribute back to the communit
 - [gopasspw/gopass](https://github.com/gopasspw/gopass) - The slightly more awesome standard unix password manager for teams (1 week ago)
 - [folke/ha-auto-grid](https://github.com/folke/ha-auto-grid) - Automatically populated Home Assistant card grids with backend filtering and shared card configuration. (1 week ago)
 - [Kareadita/Kavita](https://github.com/Kareadita/Kavita) - Kavita is a fast, feature rich, cross platform reading server. Built with the goal of being a full solution for all your reading needs. Setup your own server and share your reading collection with your friends and family. (1 week ago)
-- [github/gh-stack](https://github.com/github/gh-stack) - GitHub Stacked PRs (1 week ago)
+- [github/gh-stack](https://github.com/github/gh-stack) - GitHub Stacked PRs (2 weeks ago)
 
 
 
