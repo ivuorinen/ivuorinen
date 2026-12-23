@@ -8,11 +8,11 @@ I'm also a huge fan of open-source, and I try to contribute back to the communit
 
 #### 👷 Check out what I'm currently working on
 
+- [ivuorinen/a](https://github.com/ivuorinen/a) - A small CLI that encrypts and decrypts files with your SSH keys using the age format (today)
+- [ivuorinen/sysvinit-service-generator](https://github.com/ivuorinen/sysvinit-service-generator) - Vue 3 app for creating sysvinit service scripts (1 day ago)
+- [ivuorinen/cheatsheet-tldr](https://github.com/ivuorinen/cheatsheet-tldr) - tldr-pages/tldr pages for cheat/cheat (1 day ago)
 - [ivuorinen/starred](https://github.com/ivuorinen/starred) - Automatically updated list of my starred repos. (1 day ago)
-- [ivuorinen/davdrive](https://github.com/ivuorinen/davdrive) - `davdrive` serves the share as NFSv4 on 127.0.0.1 and mounts that with the operating system&#39;s own NFS client. (2 days ago)
-- [ivuorinen/cheatsheet-tldr](https://github.com/ivuorinen/cheatsheet-tldr) - tldr-pages/tldr pages for cheat/cheat (2 days ago)
-- [ivuorinen/homebrew-tap](https://github.com/ivuorinen/homebrew-tap) - brew tap ivuorinen/tap (2 days ago)
-- [ivuorinen/skills](https://github.com/ivuorinen/skills) - Nitpicker — a hostile audit toolkit for coding agents. One skill, one entry point, a full deck of audit command: Assumes the code is incorrect until proven otherwise. Every command files findings with evidence and a concrete fix — no compliments, no hedging. (2 days ago)
+- [ivuorinen/actions](https://github.com/ivuorinen/actions) - a collection of reusable GitHub Actions designed to streamline CI/CD processes and ensure code quality (1 day ago)
 
 #### 👨‍💻 Repositories I created recently
 
@@ -24,11 +24,11 @@ I'm also a huge fan of open-source, and I try to contribute back to the communit
 
 #### 🚀 Latest releases I've contributed to
 
-- [ivuorinen/dotfiles](https://github.com/ivuorinen/dotfiles) ([26.12.21](https://github.com/ivuorinen/dotfiles/releases/tag/26.12.21), 1 day ago) - These are my dotfiles. There are many like &#39;em, but these are mine.
-- [ivuorinen/a](https://github.com/ivuorinen/a) ([v1.1.0](https://github.com/ivuorinen/a/releases/tag/v1.1.0), 2 days ago) - A small CLI that encrypts and decrypts files with your SSH keys using the age format
-- [ivuorinen/base-configs-semantic-release](https://github.com/ivuorinen/base-configs-semantic-release) ([v4.0.0](https://github.com/ivuorinen/base-configs-semantic-release/releases/tag/v4.0.0), 2 days ago) - ivuorinen&#39;s shareable configuration for semantic-release.
-- [ville6000/tfs](https://github.com/ville6000/tfs) ([v0.23.0](https://github.com/ville6000/tfs/releases/tag/v0.23.0), 4 days ago) - Terminal client for on-prem Azure DevOps Server (TFS): browse work items, the backlog tree and pull requests in an interactive TUI, and spin up git worktrees from work items.
-- [ivuorinen/actions](https://github.com/ivuorinen/actions) ([v2026.12.16](https://github.com/ivuorinen/actions/releases/tag/v2026.12.16), 6 days ago) - a collection of reusable GitHub Actions designed to streamline CI/CD processes and ensure code quality
+- [ivuorinen/actions](https://github.com/ivuorinen/actions) ([v2026.12.22](https://github.com/ivuorinen/actions/releases/tag/v2026.12.22), 1 day ago) - a collection of reusable GitHub Actions designed to streamline CI/CD processes and ensure code quality
+- [ivuorinen/obsidian-gh-projects](https://github.com/ivuorinen/obsidian-gh-projects) ([2026.12.5](https://github.com/ivuorinen/obsidian-gh-projects/releases/tag/2026.12.5), 1 day ago) - [WIP] Obsidian.md plugin for GitHub projects listing. Optimized for Base listing.
+- [ivuorinen/dotfiles](https://github.com/ivuorinen/dotfiles) ([26.12.21](https://github.com/ivuorinen/dotfiles/releases/tag/26.12.21), 2 days ago) - These are my dotfiles. There are many like &#39;em, but these are mine.
+- [ivuorinen/a](https://github.com/ivuorinen/a) ([v1.1.0](https://github.com/ivuorinen/a/releases/tag/v1.1.0), 3 days ago) - A small CLI that encrypts and decrypts files with your SSH keys using the age format
+- [ivuorinen/base-configs-semantic-release](https://github.com/ivuorinen/base-configs-semantic-release) ([v4.0.0](https://github.com/ivuorinen/base-configs-semantic-release/releases/tag/v4.0.0), 3 days ago) - ivuorinen&#39;s shareable configuration for semantic-release.
 
 #### ⭐ Recent Stars
 
