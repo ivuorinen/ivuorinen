@@ -8,11 +8,11 @@ I'm also a huge fan of open-source, and I try to contribute back to the communit
 
 #### 👷 Check out what I'm currently working on
 
-- [ivuorinen/a](https://github.com/ivuorinen/a) - A small CLI that encrypts and decrypts files with your SSH keys using the age format (today)
-- [ivuorinen/cheatsheet-tldr](https://github.com/ivuorinen/cheatsheet-tldr) - tldr-pages/tldr pages for cheat/cheat (today)
-- [ivuorinen/gh-action-readme](https://github.com/ivuorinen/gh-action-readme) - Transform your GitHub Actions into professional documentation with multiple themes, output formats, and enterprise-grade features. (today)
-- [ivuorinen/sysvinit-service-generator](https://github.com/ivuorinen/sysvinit-service-generator) - Vue 3 app for creating sysvinit service scripts (1 day ago)
-- [ivuorinen/renovate-config](https://github.com/ivuorinen/renovate-config) -  (1 day ago)
+- [ivuorinen/a](https://github.com/ivuorinen/a) - A small CLI that encrypts and decrypts files with your SSH keys using the age format (1 day ago)
+- [ivuorinen/cheatsheet-tldr](https://github.com/ivuorinen/cheatsheet-tldr) - tldr-pages/tldr pages for cheat/cheat (1 day ago)
+- [ivuorinen/gh-action-readme](https://github.com/ivuorinen/gh-action-readme) - Transform your GitHub Actions into professional documentation with multiple themes, output formats, and enterprise-grade features. (1 day ago)
+- [ivuorinen/sysvinit-service-generator](https://github.com/ivuorinen/sysvinit-service-generator) - Vue 3 app for creating sysvinit service scripts (2 days ago)
+- [ivuorinen/renovate-config](https://github.com/ivuorinen/renovate-config) -  (2 days ago)
 
 #### 👨‍💻 Repositories I created recently
 
@@ -24,11 +24,11 @@ I'm also a huge fan of open-source, and I try to contribute back to the communit
 
 #### 🚀 Latest releases I've contributed to
 
-- [ivuorinen/actions](https://github.com/ivuorinen/actions) ([v2026.12.22](https://github.com/ivuorinen/actions/releases/tag/v2026.12.22), 1 day ago) - a collection of reusable GitHub Actions designed to streamline CI/CD processes and ensure code quality
-- [ivuorinen/obsidian-gh-projects](https://github.com/ivuorinen/obsidian-gh-projects) ([2026.12.5](https://github.com/ivuorinen/obsidian-gh-projects/releases/tag/2026.12.5), 1 day ago) - [WIP] Obsidian.md plugin for GitHub projects listing. Optimized for Base listing.
-- [ivuorinen/dotfiles](https://github.com/ivuorinen/dotfiles) ([26.12.21](https://github.com/ivuorinen/dotfiles/releases/tag/26.12.21), 2 days ago) - These are my dotfiles. There are many like &#39;em, but these are mine.
-- [ivuorinen/a](https://github.com/ivuorinen/a) ([v1.1.0](https://github.com/ivuorinen/a/releases/tag/v1.1.0), 3 days ago) - A small CLI that encrypts and decrypts files with your SSH keys using the age format
-- [ivuorinen/base-configs-semantic-release](https://github.com/ivuorinen/base-configs-semantic-release) ([v4.0.0](https://github.com/ivuorinen/base-configs-semantic-release/releases/tag/v4.0.0), 3 days ago) - ivuorinen&#39;s shareable configuration for semantic-release.
+- [ivuorinen/actions](https://github.com/ivuorinen/actions) ([v2026.12.23](https://github.com/ivuorinen/actions/releases/tag/v2026.12.23), 1 day ago) - a collection of reusable GitHub Actions designed to streamline CI/CD processes and ensure code quality
+- [ivuorinen/dotfiles](https://github.com/ivuorinen/dotfiles) ([26.12.23](https://github.com/ivuorinen/dotfiles/releases/tag/26.12.23), 1 day ago) - These are my dotfiles. There are many like &#39;em, but these are mine.
+- [ivuorinen/obsidian-gh-projects](https://github.com/ivuorinen/obsidian-gh-projects) ([2026.12.5](https://github.com/ivuorinen/obsidian-gh-projects/releases/tag/2026.12.5), 2 days ago) - [WIP] Obsidian.md plugin for GitHub projects listing. Optimized for Base listing.
+- [ivuorinen/a](https://github.com/ivuorinen/a) ([v1.1.0](https://github.com/ivuorinen/a/releases/tag/v1.1.0), 4 days ago) - A small CLI that encrypts and decrypts files with your SSH keys using the age format
+- [ivuorinen/base-configs-semantic-release](https://github.com/ivuorinen/base-configs-semantic-release) ([v4.0.0](https://github.com/ivuorinen/base-configs-semantic-release/releases/tag/v4.0.0), 4 days ago) - ivuorinen&#39;s shareable configuration for semantic-release.
 
 #### ⭐ Recent Stars
 
