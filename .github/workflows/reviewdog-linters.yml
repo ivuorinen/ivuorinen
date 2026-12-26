@@ -30,7 +30,7 @@ jobs:
           reporter: github-pr-review
 
       - name: markdownlint
-        uses: reviewdog/action-markdownlint@35165bd1319a53e25f413032556f5f1fbfe6cb63 # v0.29.1
+        uses: reviewdog/action-markdownlint@65d8587b89a93695a687949f88b4829c9c2a49b8 # v0.34.3
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
           reporter: github-pr-review
